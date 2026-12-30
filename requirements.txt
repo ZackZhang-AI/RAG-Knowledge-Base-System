@@ -121,7 +121,7 @@ propcache==0.4.1
 protobuf==6.33.4
 psutil==7.2.1
 py-cpuinfo==9.0.0
-pyarrow==23.0.1
+pyarrow==26.0.1
 pyasn1==0.6.4
 pyclipper==1.4.0
 pycparser==3.0
